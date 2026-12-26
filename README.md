@@ -10,7 +10,7 @@ The script simulates a unified electrodynamic continuum, rendering a comprehensi
   * **Region 1 (Insulating Dielectric Vacuum):** Classical electrostatic isolation regime where current approaches zero.
   * **Region 2 (Field Emission):** Quantum tunneling effect governed by field-induced barrier reduction.
   * **Critical Zone (Vacuum Birefringence / QED Effects):** High localized field intensity thresholds near the anode interface.
-  * **Region 3 (Metal Vapor Arc):** Post-breakdown regime simulating a full short-circuit saturation state once the critical anodic-thermal breakdown gap $\(d_{\text{collapse}} \approx$ 16.315 $\text{mm}\)$ is crossed.
+  * **Region 3 (Metal Vapor Arc):** Post-breakdown regime simulating a full short-circuit saturation state once the critical anodic-thermal breakdown gap $\(d_{\text{collapse}} \approx 16.315 \text{mm}\)$ is crossed.
 
 ## 🛠️ Technical Details & Specifications
 
