@@ -5,7 +5,7 @@ This component provides the theoretical parametrization and mathematical modelin
 ## 📊 Visual Output
 
 The script simulates a unified electrodynamic continuum, rendering a comprehensive logarithmic multi-region plot:
-* **Current Characteristic Curve:** Tracks the estimated interelectrode current $\(I\)$ in Amperes across a continuous sweep of distances $\(d\)$ from $0.5 \text{ mm} to 25 \text{ mm}$.
+* **Current Characteristic Curve:** Tracks the estimated interelectrode current $\(I\)$ in Amperes across a continuous sweep of distances $\(d\)$ from $0.5 \text{ mm}$ to $25 \text{ mm}$.
 * **Phenomenological Regions:** Categorizes vacuum behavior into four distinct shaded zones based on physical scaling limits:
   * **Region 1 (Insulating Dielectric Vacuum):** Classical electrostatic isolation regime where current approaches zero.
   * **Region 2 (Field Emission):** Quantum tunneling effect governed by field-induced barrier reduction.
