@@ -1,20 +1,20 @@
 # High-Vacuum Electrodynamic Phenomena Mapping
 
-This component provides the theoretical parametrization and mathematical modeling of electrical current behavior across varying interelectrode distances under high vacuum conditions (\(50 \text{ kV}\) applied potential). It maps the transition thresholds between standard vacuum insulation, quantum effects, and full dielectric collapse.
+This component provides the theoretical parametrization and mathematical modeling of electrical current behavior across varying interelectrode distances under high vacuum conditions ($\(50 \text{ kV}\)$ applied potential). It maps the transition thresholds between standard vacuum insulation, quantum effects, and full dielectric collapse.
 
 ## 📊 Visual Output
 
 The script simulates a unified electrodynamic continuum, rendering a comprehensive logarithmic multi-region plot:
-* **Current Characteristic Curve:** Tracks the estimated interelectrode current (\(I\)) in Amperes across a continuous sweep of distances (\(d\)) from \(0.5 \text{ mm}\) to \(25 \text{ mm}\).
+* **Current Characteristic Curve:** Tracks the estimated interelectrode current $\(I\) in Amperes across a continuous sweep of distances $\(d\)$ from $\(0.5 \text{ mm}\) to \(25 \text{ mm}\)$.
 * **Phenomenological Regions:** Categorizes vacuum behavior into four distinct shaded zones based on physical scaling limits:
   * **Region 1 (Insulating Dielectric Vacuum):** Classical electrostatic isolation regime where current approaches zero.
   * **Region 2 (Field Emission):** Quantum tunneling effect governed by field-induced barrier reduction.
   * **Critical Zone (Vacuum Birefringence / QED Effects):** High localized field intensity thresholds near the anode interface.
-  * **Region 3 (Metal Vapor Arc):** Post-breakdown regime simulating a full short-circuit saturation state once the critical anodic-thermal breakdown gap (\(d_{\text{collapse}} \approx 16.315 \text{ mm}\)) is crossed.
+  * **Region 3 (Metal Vapor Arc):** Post-breakdown regime simulating a full short-circuit saturation state once the critical anodic-thermal breakdown gap $\(d_{\text{collapse}} \approx 16.315 \text{ mm}\)$ is crossed.
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Evaluates field emission currents via a simplified Fowler-Nordheim framework leveraging local geometric field amplification factors (\(\beta = 16,317\)) and models sudden thermal arc transitions using an analytical Alpert collapse routine.
+* **Mathematical Foundations:** Evaluates field emission currents via a simplified Fowler-Nordheim framework leveraging local geometric field amplification factors $\(\beta = 16,317\)$ and models sudden thermal arc transitions using an analytical Alpert collapse routine.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Processes numerical continuous solvers to instantly render automated shaded span annotations and technical vector tags onto a standalone graphic window.
 
